@@ -4,18 +4,18 @@ Please try to split the information you add up into logically separated subjects
 
 # Core Sonos
 
-* [[General structure of messages|General-Structure]] (Empty)
-* [[Playback navigation|Playback-Navigation]] (Empty)
-* [[Queue manipulation|Queue-Manipulation]] (Empty)
-* [[Radio Stations|Radio-Stations]] (Empty)
-* [[Sound Settings|Sound-Settings]] (Empty)
+* [[General structure of messages|General-Structure]]
+* [[Playback navigation|Playback-Navigation]]
+* [[Queue manipulation|Queue-Manipulation]]
+* [[Radio Stations|Radio-Stations]]
+* [[Sound Settings|Sound-Settings]]
 * [[Music Library Information|Music-Library-Information]]
 * More ...
 
 # Music Services
 
-* [[Generel|MusicServiceGenerel]] (Empty)
-* [[Music Service ID's|MusicServiceIDs]] (Empty)
-* [[Pandora|Pandora]] (Empty)
-* [[Spotify|Spotify]] (Empty)
+* [[Generel|MusicServiceGenerel]]
+* [[Music Service ID's|MusicServiceIDs]]
+* [[Pandora|Pandora]]
+* [[Spotify|Spotify]]
 * More ...
