@@ -64,4 +64,26 @@ Example XML for e.g. the albums as follows:
 </s:Envelope>
 ```
 
-Some metadata for the search is contained in the responce and the code for the search items are contained in the `Result`tag as text.
+Some metadata for the search is contained in the response and the code for the search items are contained in the `Result` tag as text. Interpreting the result as XML it looks like the following:
+```xml
+<DIDL-Lite xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:upnp="urn:schemas-upnp-org:metadata-1-0/upnp/" xmlns:r="urn:schemas-rinconnetworks-com:metadata-1-0/" xmlns="urn:schemas-upnp-org:metadata-1-0/DIDL-Lite/">
+  <container id="A:ALBUM/...and%20Justice%20for%20All" parentID="A:ALBUM" restricted="true">
+    <dc:title>...and Justice for All</dc:title>
+    <upnp:class>object.container.album.musicAlbum</upnp:class>
+    <res protocolInfo="x-rincon-playlist:*:*:*">x-rincon-playlist:RINCON_000E5884455C01400#A:ALBUM/...and%20Justice%20for%20All</res>
+    <dc:creator>Metallica</dc:creator>
+    <upnp:albumArtURI>/getaa?u=x-file-cifs%3a%2f%2fTLE-SERVER%2fshare%2fogg%2fMetallica%2520-%2520and%2520Justice%2520for%2520All%2f01%2520-%2520Blackened.ogg&amp;v=2</upnp:albumArtURI>
+  </container>
+  <container id="A:ALBUM/...But%20Seriously" parentID="A:ALBUM" restricted="true">
+    <dc:title>...But Seriously</dc:title>
+    <upnp:class>object.container.album.musicAlbum</upnp:class>
+    <res protocolInfo="x-rincon-playlist:*:*:*">x-rincon-playlist:RINCON_000E5884455C01400#A:ALBUM/...But%20Seriously</res>
+    <dc:creator>Phil Collins</dc:creator>
+    <upnp:albumArtURI>/getaa?u=x-file-cifs%3a%2f%2fTLE-SERVER%2fshare%2fogg%2fPhil%2520Collins%2520-%2520But%2520Seriously%2f01%2520-%2520Hang%2520in%2520Long%2520Enough.ogg&amp;v=2</upnp:albumArtURI>
+  </container>
+</DIDL-Lite>
+```
+
+With a few exceptions, listed in the following, all the return values for these queries look the same as the exmaples shown above:
+* The `A:PLAYLISTS` item in the folder search has no `res` tag
+* The returned items in the tracks search are contained in `item` tags and not `container` tags. Futhermore, they contain some more tags with information (e.g. a `album` tag) than they other types of items, see the [tracks_details.xml file](https://github.com/SonosCollaboration/SonosProtocol/blob/master/music_library_information/tracks_details.xml) for details.
