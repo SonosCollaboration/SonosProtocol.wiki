@@ -84,6 +84,6 @@ Some metadata for the search is contained in the response and the code for the s
 </DIDL-Lite>
 ```
 
-With a few exceptions, listed in the following, all the return values for these queries look the same as the exmaples shown above:
+Notice how, even though we are dealing with a album item, the name of the album is contained in the `title` tag and not, as one might think, in a `album` tage. The `title` tag is used for the name of the search item in all the searches. With a few exceptions, listed in the following, all the return values for these queries look the same as the exmaples shown above:
 * The `A:PLAYLISTS` item in the folder search has no `res` tag
-* The returned items in the tracks search are contained in `item` tags and not `container` tags. Futhermore, they contain some more tags with information (e.g. a `album` tag) than they other types of items, see the [tracks_details.xml file](https://github.com/SonosCollaboration/SonosProtocol/blob/master/music_library_information/tracks_details.xml) for details.
+* The returned items in the tracks search are contained in `item` tags and not `container` tags. Futhermore, they contain some more tags with information (e.g. an `album` tag) than they other types of items, see the [tracks_details.xml file](https://github.com/SonosCollaboration/SonosProtocol/blob/master/music_library_information/tracks_details.xml) for details.
