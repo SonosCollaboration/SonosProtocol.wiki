@@ -9,7 +9,7 @@ Please try to split the information you add up into logically separated subjects
 * [Queue manipulation](QueueManipulation) (Empty)
 * [Radio Stations](RadioStations) (Empty)
 * [Sound Settings](SoundSettings) (Empty)
-* [Music Library Information](MusicLibraryInformation)
+* [Music Library Information](/MusicLibraryInformation)
 * More ...
 
 # Music Services
