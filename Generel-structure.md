@@ -55,7 +55,7 @@ There is an `Envelope` and a `Body` tag, which is common to all Sonos commands. 
 Example bodies for the requests will be listed in each of the function specific articles.
 
 # Example implementations
-Below are the only code examples to be found on this wiki. They are generally avoided in order to keep this documentation project programming language and project agnostic, but are listed here to get people started with an implementation. The code example are listed alphabetically by programming language name.
+Below are the only code examples to be found on this wiki. They are generally avoided in order to keep this documentation project programming language and project independent, but are listed here to get people started with an implementation. The code example are listed alphabetically by programming language name.
 
 ## Python
 ```python
