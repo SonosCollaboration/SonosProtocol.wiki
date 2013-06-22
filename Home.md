@@ -4,7 +4,7 @@ Please try to split the information you add up into logically separated subjects
 
 # Core Sonos
 
-* [[Generel structure of messages|Generel-Structure]]
+* [[Generel structure of messages|General-Structure]]
 * [[Playback navigation|Playback-Navigation]]
 * [[Queue manipulation|Queue-Manipulation]]
 * [[Radio Stations|Radio-Stations]]
