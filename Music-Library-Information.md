@@ -2,8 +2,8 @@ This pages describes the different queries that can be performed to retrieve inf
 
 Item     | Value
 ---------|-------------------------------------------------
-Endpoint | [[Content directory endpoint|Generel-Structure]]
-Action   | [[Browse action|Generel-Structure]]             
+Endpoint | [[Content Directory Endpoint|Generel-Structure#endpoints]]
+Action   | "urn:schemas-upnp-org:service:ContentDirectory:1#Browse"
 
 # XML body
 
