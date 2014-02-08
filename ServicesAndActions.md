@@ -1,1309 +1,1309 @@
-= AVTransport =
+# AVTransport
 
 The AVTransport service has the following actions:
 
-== SetAVTransportURI ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | CurrentURI                       | string     |
-| input           | CurrentURIMetaData               | string     |
-
-== SetNextAVTransportURI ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | NextURI                          | string     |
-| input           | NextURIMetaData                  | string     |
-
-== AddURIToQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | EnqueuedURI                      | string     |
-| input           | EnqueuedURIMetaData              | string     |
-| input           | DesiredFirstTrackNumberEnqueued  | ui4        |
-| input           | EnqueueAsNext                    | boolean    |
-| output          | FirstTrackNumberEnqueued         | ui4        |
-| output          | NumTracksAdded                   | ui4        |
-| output          | NewQueueLength                   | ui4        |
-
-== AddMultipleURIsToQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | UpdateID                         | ui4        |
-| input           | NumberOfURIs                     | ui4        |
-| input           | EnqueuedURIs                     | string     |
-| input           | EnqueuedURIsMetaData             | string     |
-| input           | ContainerURI                     | string     |
-| input           | ContainerMetaData                | string     |
-| input           | DesiredFirstTrackNumberEnqueued  | ui4        |
-| input           | EnqueueAsNext                    | boolean    |
-| output          | FirstTrackNumberEnqueued         | ui4        |
-| output          | NumTracksAdded                   | ui4        |
-| output          | NewQueueLength                   | ui4        |
-| output          | NewUpdateID                      | ui4        |
-
-== ReorderTracksInQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | StartingIndex                    | ui4        |
-| input           | NumberOfTracks                   | ui4        |
-| input           | InsertBefore                     | ui4        |
-| input           | UpdateID                         | ui4        |
-
-== RemoveTrackFromQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | ObjectID                         | string     |
-| input           | UpdateID                         | ui4        |
-
-== RemoveTrackRangeFromQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | UpdateID                         | ui4        |
-| input           | StartingIndex                    | ui4        |
-| input           | NumberOfTracks                   | ui4        |
-| output          | NewUpdateID                      | ui4        |
-
-== RemoveAllTracksFromQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-
-== SaveQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Title                            | string     |
-| input           | ObjectID                         | string     |
-| output          | AssignedObjectID                 | string     |
-
-== BackupQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-
-== CreateSavedQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Title                            | string     |
-| input           | EnqueuedURI                      | string     |
-| input           | EnqueuedURIMetaData              | string     |
-| output          | NumTracksAdded                   | ui4        |
-| output          | NewQueueLength                   | ui4        |
-| output          | AssignedObjectID                 | string     |
-| output          | NewUpdateID                      | ui4        |
-
-== AddURIToSavedQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | ObjectID                         | string     |
-| input           | UpdateID                         | ui4        |
-| input           | EnqueuedURI                      | string     |
-| input           | EnqueuedURIMetaData              | string     |
-| input           | AddAtIndex                       | ui4        |
-| output          | NumTracksAdded                   | ui4        |
-| output          | NewQueueLength                   | ui4        |
-| output          | NewUpdateID                      | ui4        |
-
-== ReorderTracksInSavedQueue ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | ObjectID                         | string     |
-| input           | UpdateID                         | ui4        |
-| input           | TrackList                        | string     |
-| input           | NewPositionList                  | string     |
-| output          | QueueLengthChange                | i4         |
-| output          | NewQueueLength                   | ui4        |
-| output          | NewUpdateID                      | ui4        |
+## SetAVTransportURI
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | CurrentURI                       | string   |
+| input         | CurrentURIMetaData               | string   |
+
+## SetNextAVTransportURI
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | NextURI                          | string   |
+| input         | NextURIMetaData                  | string   |
+
+## AddURIToQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | EnqueuedURI                      | string   |
+| input         | EnqueuedURIMetaData              | string   |
+| input         | DesiredFirstTrackNumberEnqueued  | ui4      |
+| input         | EnqueueAsNext                    | boolean  |
+| output        | FirstTrackNumberEnqueued         | ui4      |
+| output        | NumTracksAdded                   | ui4      |
+| output        | NewQueueLength                   | ui4      |
+
+## AddMultipleURIsToQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | UpdateID                         | ui4      |
+| input         | NumberOfURIs                     | ui4      |
+| input         | EnqueuedURIs                     | string   |
+| input         | EnqueuedURIsMetaData             | string   |
+| input         | ContainerURI                     | string   |
+| input         | ContainerMetaData                | string   |
+| input         | DesiredFirstTrackNumberEnqueued  | ui4      |
+| input         | EnqueueAsNext                    | boolean  |
+| output        | FirstTrackNumberEnqueued         | ui4      |
+| output        | NumTracksAdded                   | ui4      |
+| output        | NewQueueLength                   | ui4      |
+| output        | NewUpdateID                      | ui4      |
+
+## ReorderTracksInQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | StartingIndex                    | ui4      |
+| input         | NumberOfTracks                   | ui4      |
+| input         | InsertBefore                     | ui4      |
+| input         | UpdateID                         | ui4      |
+
+## RemoveTrackFromQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | ObjectID                         | string   |
+| input         | UpdateID                         | ui4      |
+
+## RemoveTrackRangeFromQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | UpdateID                         | ui4      |
+| input         | StartingIndex                    | ui4      |
+| input         | NumberOfTracks                   | ui4      |
+| output        | NewUpdateID                      | ui4      |
+
+## RemoveAllTracksFromQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+
+## SaveQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Title                            | string   |
+| input         | ObjectID                         | string   |
+| output        | AssignedObjectID                 | string   |
+
+## BackupQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+
+## CreateSavedQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Title                            | string   |
+| input         | EnqueuedURI                      | string   |
+| input         | EnqueuedURIMetaData              | string   |
+| output        | NumTracksAdded                   | ui4      |
+| output        | NewQueueLength                   | ui4      |
+| output        | AssignedObjectID                 | string   |
+| output        | NewUpdateID                      | ui4      |
+
+## AddURIToSavedQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | ObjectID                         | string   |
+| input         | UpdateID                         | ui4      |
+| input         | EnqueuedURI                      | string   |
+| input         | EnqueuedURIMetaData              | string   |
+| input         | AddAtIndex                       | ui4      |
+| output        | NumTracksAdded                   | ui4      |
+| output        | NewQueueLength                   | ui4      |
+| output        | NewUpdateID                      | ui4      |
+
+## ReorderTracksInSavedQueue
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | ObjectID                         | string   |
+| input         | UpdateID                         | ui4      |
+| input         | TrackList                        | string   |
+| input         | NewPositionList                  | string   |
+| output        | QueueLengthChange                | i4       |
+| output        | NewQueueLength                   | ui4      |
+| output        | NewUpdateID                      | ui4      |
 
-== GetMediaInfo ==
+## GetMediaInfo
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | NrTracks                         | ui4        |
-| output          | MediaDuration                    | string     |
-| output          | CurrentURI                       | string     |
-| output          | CurrentURIMetaData               | string     |
-| output          | NextURI                          | string     |
-| output          | NextURIMetaData                  | string     |
-| output          | PlayMedium                       | string     |
-| output          | RecordMedium                     | string     |
-| output          | WriteStatus                      | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | NrTracks                         | ui4      |
+| output        | MediaDuration                    | string   |
+| output        | CurrentURI                       | string   |
+| output        | CurrentURIMetaData               | string   |
+| output        | NextURI                          | string   |
+| output        | NextURIMetaData                  | string   |
+| output        | PlayMedium                       | string   |
+| output        | RecordMedium                     | string   |
+| output        | WriteStatus                      | string   |
 
-== GetTransportInfo ==
+## GetTransportInfo
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | CurrentTransportState            | string     |
-| output          | CurrentTransportStatus           | string     |
-| output          | CurrentSpeed                     | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | CurrentTransportState            | string   |
+| output        | CurrentTransportStatus           | string   |
+| output        | CurrentSpeed                     | string   |
 
-== GetPositionInfo ==
+## GetPositionInfo
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | Track                            | ui4        |
-| output          | TrackDuration                    | string     |
-| output          | TrackMetaData                    | string     |
-| output          | TrackURI                         | string     |
-| output          | RelTime                          | string     |
-| output          | AbsTime                          | string     |
-| output          | RelCount                         | i4         |
-| output          | AbsCount                         | i4         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | Track                            | ui4      |
+| output        | TrackDuration                    | string   |
+| output        | TrackMetaData                    | string   |
+| output        | TrackURI                         | string   |
+| output        | RelTime                          | string   |
+| output        | AbsTime                          | string   |
+| output        | RelCount                         | i4       |
+| output        | AbsCount                         | i4       |
 
-== GetDeviceCapabilities ==
+## GetDeviceCapabilities
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | PlayMedia                        | string     |
-| output          | RecMedia                         | string     |
-| output          | RecQualityModes                  | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | PlayMedia                        | string   |
+| output        | RecMedia                         | string   |
+| output        | RecQualityModes                  | string   |
 
-== GetTransportSettings ==
+## GetTransportSettings
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | PlayMode                         | string     |
-| output          | RecQualityMode                   | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | PlayMode                         | string   |
+| output        | RecQualityMode                   | string   |
 
-== GetCrossfadeMode ==
+## GetCrossfadeMode
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | CrossfadeMode                    | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | CrossfadeMode                    | boolean  |
 
-== Stop ==
+## Stop
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
 
-== Play ==
+## Play
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Speed                            | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Speed                            | string   |
 
-== Pause ==
+## Pause
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-
-== Seek ==
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+
+## Seek
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Unit                             | string     |
-| input           | Target                           | string     |
-
-== Next ==
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Unit                             | string   |
+| input         | Target                           | string   |
+
+## Next
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
 
-== NextProgrammedRadioTracks ==
+## NextProgrammedRadioTracks
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
 
-== Previous ==
+## Previous
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
 
-== NextSection ==
+## NextSection
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
 
-== PreviousSection ==
+## PreviousSection
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
 
-== SetPlayMode ==
+## SetPlayMode
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | NewPlayMode                      | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | NewPlayMode                      | string   |
 
-== SetCrossfadeMode ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | CrossfadeMode                    | boolean    |
+## SetCrossfadeMode
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | CrossfadeMode                    | boolean  |
 
-== NotifyDeletedURI ==
+## NotifyDeletedURI
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | DeletedURI                       | string     |
-
-== GetCurrentTransportActions ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | Actions                          | string     |
-
-== BecomeCoordinatorOfStandaloneGroup ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-
-== DelegateGroupCoordinationTo ==
-
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | NewCoordinator                   | string     |
-| input           | RejoinGroup                      | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | DeletedURI                       | string   |
+
+## GetCurrentTransportActions
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | Actions                          | string   |
+
+## BecomeCoordinatorOfStandaloneGroup
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+
+## DelegateGroupCoordinationTo
+
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | NewCoordinator                   | string   |
+| input         | RejoinGroup                      | boolean  |
 
-== BecomeGroupCoordinator ==
+## BecomeGroupCoordinator
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | CurrentCoordinator               | string     |
-| input           | CurrentGroupID                   | string     |
-| input           | OtherMembers                     | string     |
-| input           | TransportSettings                | string     |
-| input           | CurrentURI                       | string     |
-| input           | CurrentURIMetaData               | string     |
-| input           | SleepTimerState                  | string     |
-| input           | AlarmState                       | string     |
-| input           | StreamRestartState               | string     |
-| input           | CurrentQueueTrackList            | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | CurrentCoordinator               | string   |
+| input         | CurrentGroupID                   | string   |
+| input         | OtherMembers                     | string   |
+| input         | TransportSettings                | string   |
+| input         | CurrentURI                       | string   |
+| input         | CurrentURIMetaData               | string   |
+| input         | SleepTimerState                  | string   |
+| input         | AlarmState                       | string   |
+| input         | StreamRestartState               | string   |
+| input         | CurrentQueueTrackList            | string   |
 
-== BecomeGroupCoordinatorAndSource ==
+## BecomeGroupCoordinatorAndSource
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | CurrentCoordinator               | string     |
-| input           | CurrentGroupID                   | string     |
-| input           | OtherMembers                     | string     |
-| input           | CurrentURI                       | string     |
-| input           | CurrentURIMetaData               | string     |
-| input           | SleepTimerState                  | string     |
-| input           | AlarmState                       | string     |
-| input           | StreamRestartState               | string     |
-| input           | CurrentAVTTrackList              | string     |
-| input           | CurrentQueueTrackList            | string     |
-| input           | CurrentSourceState               | string     |
-| input           | ResumePlayback                   | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | CurrentCoordinator               | string   |
+| input         | CurrentGroupID                   | string   |
+| input         | OtherMembers                     | string   |
+| input         | CurrentURI                       | string   |
+| input         | CurrentURIMetaData               | string   |
+| input         | SleepTimerState                  | string   |
+| input         | AlarmState                       | string   |
+| input         | StreamRestartState               | string   |
+| input         | CurrentAVTTrackList              | string   |
+| input         | CurrentQueueTrackList            | string   |
+| input         | CurrentSourceState               | string   |
+| input         | ResumePlayback                   | boolean  |
 
-== ChangeCoordinator ==
+## ChangeCoordinator
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | CurrentCoordinator               | string     |
-| input           | NewCoordinator                   | string     |
-| input           | NewTransportSettings             | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | CurrentCoordinator               | string   |
+| input         | NewCoordinator                   | string   |
+| input         | NewTransportSettings             | string   |
 
-== ChangeTransportSettings ==
+## ChangeTransportSettings
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | NewTransportSettings             | string     |
-| input           | CurrentAVTransportURI            | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | NewTransportSettings             | string   |
+| input         | CurrentAVTransportURI            | string   |
 
-== ConfigureSleepTimer ==
+## ConfigureSleepTimer
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | NewSleepTimerDuration            | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | NewSleepTimerDuration            | string   |
 
-== GetRemainingSleepTimerDuration ==
+## GetRemainingSleepTimerDuration
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | RemainingSleepTimerDuration      | string     |
-| output          | CurrentSleepTimerGeneration      | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | RemainingSleepTimerDuration      | string   |
+| output        | CurrentSleepTimerGeneration      | ui4      |
 
-== RunAlarm ==
+## RunAlarm
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | AlarmID                          | ui4        |
-| input           | LoggedStartTime                  | string     |
-| input           | Duration                         | string     |
-| input           | ProgramURI                       | string     |
-| input           | ProgramMetaData                  | string     |
-| input           | PlayMode                         | string     |
-| input           | Volume                           | ui2        |
-| input           | IncludeLinkedZones               | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | AlarmID                          | ui4      |
+| input         | LoggedStartTime                  | string   |
+| input         | Duration                         | string   |
+| input         | ProgramURI                       | string   |
+| input         | ProgramMetaData                  | string   |
+| input         | PlayMode                         | string   |
+| input         | Volume                           | ui2      |
+| input         | IncludeLinkedZones               | boolean  |
 
-== StartAutoplay ==
+## StartAutoplay
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | ProgramURI                       | string     |
-| input           | ProgramMetaData                  | string     |
-| input           | Volume                           | ui2        |
-| input           | IncludeLinkedZones               | boolean    |
-| input           | ResetVolumeAfter                 | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | ProgramURI                       | string   |
+| input         | ProgramMetaData                  | string   |
+| input         | Volume                           | ui2      |
+| input         | IncludeLinkedZones               | boolean  |
+| input         | ResetVolumeAfter                 | boolean  |
 
-== GetRunningAlarmProperties ==
+## GetRunningAlarmProperties
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | AlarmID                          | ui4        |
-| output          | GroupID                          | string     |
-| output          | LoggedStartTime                  | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | AlarmID                          | ui4      |
+| output        | GroupID                          | string   |
+| output        | LoggedStartTime                  | string   |
 
-== SnoozeAlarm ==
+## SnoozeAlarm
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Duration                         | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Duration                         | string   |
 
 
-= AlarmClock =
+# AlarmClock
 
 The AlarmClock service has the following actions:
 
-== SetFormat ==
+## SetFormat
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | DesiredTimeFormat                | string     |
-| input           | DesiredDateFormat                | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | DesiredTimeFormat                | string   |
+| input         | DesiredDateFormat                | string   |
 
-== GetFormat ==
+## GetFormat
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentTimeFormat                | string     |
-| output          | CurrentDateFormat                | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentTimeFormat                | string   |
+| output        | CurrentDateFormat                | string   |
 
-== SetTimeZone ==
+## SetTimeZone
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | Index                            | i4         |
-| input           | AutoAdjustDst                    | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | Index                            | i4       |
+| input         | AutoAdjustDst                    | boolean  |
 
-== GetTimeZone ==
+## GetTimeZone
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | Index                            | i4         |
-| output          | AutoAdjustDst                    | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| output        | Index                            | i4       |
+| output        | AutoAdjustDst                    | boolean  |
 
-== GetTimeZoneAndRule ==
+## GetTimeZoneAndRule
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | Index                            | i4         |
-| output          | AutoAdjustDst                    | boolean    |
-| output          | CurrentTimeZone                  | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | Index                            | i4       |
+| output        | AutoAdjustDst                    | boolean  |
+| output        | CurrentTimeZone                  | string   |
 
-== GetTimeZoneRule ==
+## GetTimeZoneRule
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | Index                            | i4         |
-| output          | TimeZone                         | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | Index                            | i4       |
+| output        | TimeZone                         | string   |
 
-== SetTimeServer ==
+## SetTimeServer
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | DesiredTimeServer                | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | DesiredTimeServer                | string   |
 
-== GetTimeServer ==
+## GetTimeServer
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentTimeServer                | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentTimeServer                | string   |
 
-== SetTimeNow ==
+## SetTimeNow
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | DesiredTime                      | string     |
-| input           | TimeZoneForDesiredTime           | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | DesiredTime                      | string   |
+| input         | TimeZoneForDesiredTime           | string   |
 
-== GetHouseholdTimeAtStamp ==
+## GetHouseholdTimeAtStamp
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | TimeStamp                        | string     |
-| output          | HouseholdUTCTime                 | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | TimeStamp                        | string   |
+| output        | HouseholdUTCTime                 | string   |
 
-== GetTimeNow ==
+## GetTimeNow
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentUTCTime                   | string     |
-| output          | CurrentLocalTime                 | string     |
-| output          | CurrentTimeZone                  | string     |
-| output          | CurrentTimeGeneration            | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentUTCTime                   | string   |
+| output        | CurrentLocalTime                 | string   |
+| output        | CurrentTimeZone                  | string   |
+| output        | CurrentTimeGeneration            | ui4      |
 
-== CreateAlarm ==
+## CreateAlarm
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | StartLocalTime                   | string     |
-| input           | Duration                         | string     |
-| input           | Recurrence                       | string     |
-| input           | Enabled                          | boolean    |
-| input           | RoomUUID                         | string     |
-| input           | ProgramURI                       | string     |
-| input           | ProgramMetaData                  | string     |
-| input           | PlayMode                         | string     |
-| input           | Volume                           | ui2        |
-| input           | IncludeLinkedZones               | boolean    |
-| output          | AssignedID                       | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | StartLocalTime                   | string   |
+| input         | Duration                         | string   |
+| input         | Recurrence                       | string   |
+| input         | Enabled                          | boolean  |
+| input         | RoomUUID                         | string   |
+| input         | ProgramURI                       | string   |
+| input         | ProgramMetaData                  | string   |
+| input         | PlayMode                         | string   |
+| input         | Volume                           | ui2      |
+| input         | IncludeLinkedZones               | boolean  |
+| output        | AssignedID                       | ui4      |
 
-== UpdateAlarm ==
+## UpdateAlarm
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ID                               | ui4        |
-| input           | StartLocalTime                   | string     |
-| input           | Duration                         | string     |
-| input           | Recurrence                       | string     |
-| input           | Enabled                          | boolean    |
-| input           | RoomUUID                         | string     |
-| input           | ProgramURI                       | string     |
-| input           | ProgramMetaData                  | string     |
-| input           | PlayMode                         | string     |
-| input           | Volume                           | ui2        |
-| input           | IncludeLinkedZones               | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | ID                               | ui4      |
+| input         | StartLocalTime                   | string   |
+| input         | Duration                         | string   |
+| input         | Recurrence                       | string   |
+| input         | Enabled                          | boolean  |
+| input         | RoomUUID                         | string   |
+| input         | ProgramURI                       | string   |
+| input         | ProgramMetaData                  | string   |
+| input         | PlayMode                         | string   |
+| input         | Volume                           | ui2      |
+| input         | IncludeLinkedZones               | boolean  |
 
-== DestroyAlarm ==
+## DestroyAlarm
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ID                               | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | ID                               | ui4      |
 
-== ListAlarms ==
+## ListAlarms
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentAlarmList                 | string     |
-| output          | CurrentAlarmListVersion          | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentAlarmList                 | string   |
+| output        | CurrentAlarmListVersion          | string   |
 
-== SetDailyIndexRefreshTime ==
+## SetDailyIndexRefreshTime
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | DesiredDailyIndexRefreshTime     | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | DesiredDailyIndexRefreshTime     | string   |
 
-== GetDailyIndexRefreshTime ==
+## GetDailyIndexRefreshTime
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentDailyIndexRefreshTime     | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentDailyIndexRefreshTime     | string   |
 
 
-= ContentDirectory =
+# ContentDirectory
 
 The ContentDirectory service has the following actions:
 
-== GetSearchCapabilities ==
+## GetSearchCapabilities
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | SearchCaps                       | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | SearchCaps                       | string   |
 
-== GetSortCapabilities ==
+## GetSortCapabilities
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | SortCaps                         | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | SortCaps                         | string   |
 
-== GetSystemUpdateID ==
+## GetSystemUpdateID
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | Id                               | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| output        | Id                               | ui4      |
 
-== GetAlbumArtistDisplayOption ==
+## GetAlbumArtistDisplayOption
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | AlbumArtistDisplayOption         | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | AlbumArtistDisplayOption         | string   |
 
-== GetLastIndexChange ==
+## GetLastIndexChange
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | LastIndexChange                  | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | LastIndexChange                  | string   |
 
-== Browse ==
+## Browse
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ObjectID                         | string     |
-| input           | BrowseFlag                       | string     |
-| input           | Filter                           | string     |
-| input           | StartingIndex                    | ui4        |
-| input           | RequestedCount                   | ui4        |
-| input           | SortCriteria                     | string     |
-| output          | Result                           | string     |
-| output          | NumberReturned                   | ui4        |
-| output          | TotalMatches                     | ui4        |
-| output          | UpdateID                         | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | ObjectID                         | string   |
+| input         | BrowseFlag                       | string   |
+| input         | Filter                           | string   |
+| input         | StartingIndex                    | ui4      |
+| input         | RequestedCount                   | ui4      |
+| input         | SortCriteria                     | string   |
+| output        | Result                           | string   |
+| output        | NumberReturned                   | ui4      |
+| output        | TotalMatches                     | ui4      |
+| output        | UpdateID                         | ui4      |
 
-== FindPrefix ==
+## FindPrefix
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ObjectID                         | string     |
-| input           | Prefix                           | string     |
-| output          | StartingIndex                    | ui4        |
-| output          | UpdateID                         | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | ObjectID                         | string   |
+| input         | Prefix                           | string   |
+| output        | StartingIndex                    | ui4      |
+| output        | UpdateID                         | ui4      |
 
-== GetAllPrefixLocations ==
+## GetAllPrefixLocations
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ObjectID                         | string     |
-| output          | TotalPrefixes                    | ui4        |
-| output          | PrefixAndIndexCSV                | string     |
-| output          | UpdateID                         | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | ObjectID                         | string   |
+| output        | TotalPrefixes                    | ui4      |
+| output        | PrefixAndIndexCSV                | string   |
+| output        | UpdateID                         | ui4      |
 
-== CreateObject ==
+## CreateObject
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ContainerID                      | string     |
-| input           | Elements                         | string     |
-| output          | ObjectID                         | string     |
-| output          | Result                           | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | ContainerID                      | string   |
+| input         | Elements                         | string   |
+| output        | ObjectID                         | string   |
+| output        | Result                           | string   |
 
-== UpdateObject ==
+## UpdateObject
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ObjectID                         | string     |
-| input           | CurrentTagValue                  | string     |
-| input           | NewTagValue                      | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | ObjectID                         | string   |
+| input         | CurrentTagValue                  | string   |
+| input         | NewTagValue                      | string   |
 
-== DestroyObject ==
+## DestroyObject
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ObjectID                         | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | ObjectID                         | string   |
 
-== RefreshShareList ==
+## RefreshShareList
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
+| **Direction** | **Name**                         | **Type** |
 
-== RefreshShareIndex ==
+## RefreshShareIndex
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | AlbumArtistDisplayOption         | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | AlbumArtistDisplayOption         | string   |
 
-== RequestResort ==
+## RequestResort
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | SortOrder                        | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | SortOrder                        | string   |
 
-== GetShareIndexInProgress ==
+## GetShareIndexInProgress
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | IsIndexing                       | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| output        | IsIndexing                       | boolean  |
 
-== GetBrowseable ==
+## GetBrowseable
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | IsBrowseable                     | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| output        | IsBrowseable                     | boolean  |
 
-== SetBrowseable ==
+## SetBrowseable
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | Browseable                       | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | Browseable                       | boolean  |
 
 
-= DeviceProperties =
+# DeviceProperties
 
 The DeviceProperties service has the following actions:
 
-== SetLEDState ==
+## SetLEDState
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | DesiredLEDState                  | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | DesiredLEDState                  | string   |
 
-== GetLEDState ==
+## GetLEDState
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentLEDState                  | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentLEDState                  | string   |
 
-== SetInvisible ==
+## SetInvisible
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | DesiredInvisible                 | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | DesiredInvisible                 | boolean  |
 
-== GetInvisible ==
+## GetInvisible
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentInvisible                 | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentInvisible                 | boolean  |
 
-== AddBondedZones ==
+## AddBondedZones
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ChannelMapSet                    | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | ChannelMapSet                    | string   |
 
-== RemoveBondedZones ==
+## RemoveBondedZones
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ChannelMapSet                    | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | ChannelMapSet                    | string   |
 
-== CreateStereoPair ==
+## CreateStereoPair
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ChannelMapSet                    | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | ChannelMapSet                    | string   |
 
-== SeparateStereoPair ==
+## SeparateStereoPair
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ChannelMapSet                    | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | ChannelMapSet                    | string   |
 
-== SetZoneAttributes ==
+## SetZoneAttributes
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | DesiredZoneName                  | string     |
-| input           | DesiredIcon                      | string     |
-| input           | DesiredConfiguration             | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | DesiredZoneName                  | string   |
+| input         | DesiredIcon                      | string   |
+| input         | DesiredConfiguration             | string   |
 
-== GetZoneAttributes ==
+## GetZoneAttributes
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentZoneName                  | string     |
-| output          | CurrentIcon                      | string     |
-| output          | CurrentConfiguration             | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentZoneName                  | string   |
+| output        | CurrentIcon                      | string   |
+| output        | CurrentConfiguration             | string   |
 
-== GetHouseholdID ==
+## GetHouseholdID
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentHouseholdID               | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentHouseholdID               | string   |
 
-== GetZoneInfo ==
+## GetZoneInfo
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | SerialNumber                     | string     |
-| output          | SoftwareVersion                  | string     |
-| output          | DisplaySoftwareVersion           | string     |
-| output          | HardwareVersion                  | string     |
-| output          | IPAddress                        | string     |
-| output          | MACAddress                       | string     |
-| output          | CopyrightInfo                    | string     |
-| output          | ExtraInfo                        | string     |
-| output          | HTAudioIn                        | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| output        | SerialNumber                     | string   |
+| output        | SoftwareVersion                  | string   |
+| output        | DisplaySoftwareVersion           | string   |
+| output        | HardwareVersion                  | string   |
+| output        | IPAddress                        | string   |
+| output        | MACAddress                       | string   |
+| output        | CopyrightInfo                    | string   |
+| output        | ExtraInfo                        | string   |
+| output        | HTAudioIn                        | ui4      |
 
-== SetAutoplayLinkedZones ==
+## SetAutoplayLinkedZones
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | IncludeLinkedZones               | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | IncludeLinkedZones               | boolean  |
 
-== GetAutoplayLinkedZones ==
+## GetAutoplayLinkedZones
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | IncludeLinkedZones               | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| output        | IncludeLinkedZones               | boolean  |
 
-== SetAutoplayRoomUUID ==
+## SetAutoplayRoomUUID
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | RoomUUID                         | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | RoomUUID                         | string   |
 
-== GetAutoplayRoomUUID ==
+## GetAutoplayRoomUUID
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | RoomUUID                         | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | RoomUUID                         | string   |
 
-== SetAutoplayVolume ==
+## SetAutoplayVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | Volume                           | ui2        |
+| **Direction** | **Name**                         | **Type** |
+| input         | Volume                           | ui2      |
 
-== GetAutoplayVolume ==
+## GetAutoplayVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentVolume                    | ui2        |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentVolume                    | ui2      |
 
-== ImportSetting ==
+## ImportSetting
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | SettingID                        | ui4        |
-| input           | SettingURI                       | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | SettingID                        | ui4      |
+| input         | SettingURI                       | string   |
 
-== SetUseAutoplayVolume ==
+## SetUseAutoplayVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | UseVolume                        | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | UseVolume                        | boolean  |
 
-== GetUseAutoplayVolume ==
+## GetUseAutoplayVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | UseVolume                        | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| output        | UseVolume                        | boolean  |
 
-== AddHTSatellite ==
+## AddHTSatellite
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | HTSatChanMapSet                  | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | HTSatChanMapSet                  | string   |
 
-== RemoveHTSatellite ==
+## RemoveHTSatellite
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | SatRoomUUID                      | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | SatRoomUUID                      | string   |
 
 
-= GroupManagement =
+# GroupManagement
 
 The GroupManagement service has the following actions:
 
-== AddMember ==
+## AddMember
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | MemberID                         | string     |
-| output          | CurrentTransportSettings         | string     |
-| output          | GroupUUIDJoined                  | string     |
-| output          | ResetVolumeAfter                 | boolean    |
-| output          | VolumeAVTransportURI             | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | MemberID                         | string   |
+| output        | CurrentTransportSettings         | string   |
+| output        | GroupUUIDJoined                  | string   |
+| output        | ResetVolumeAfter                 | boolean  |
+| output        | VolumeAVTransportURI             | string   |
 
-== RemoveMember ==
+## RemoveMember
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | MemberID                         | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | MemberID                         | string   |
 
-== ReportTrackBufferingResult ==
+## ReportTrackBufferingResult
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | MemberID                         | string     |
-| input           | ResultCode                       | i4         |
+| **Direction** | **Name**                         | **Type** |
+| input         | MemberID                         | string   |
+| input         | ResultCode                       | i4       |
 
 
-= GroupRenderingControl =
+# GroupRenderingControl
 
 The GroupRenderingControl service has the following actions:
 
-== GetGroupMute ==
+## GetGroupMute
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | CurrentMute                      | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | CurrentMute                      | boolean  |
 
-== SetGroupMute ==
+## SetGroupMute
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | DesiredMute                      | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | DesiredMute                      | boolean  |
 
-== GetGroupVolume ==
+## GetGroupVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | CurrentVolume                    | ui2        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | CurrentVolume                    | ui2      |
 
-== SetGroupVolume ==
+## SetGroupVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | DesiredVolume                    | ui2        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | DesiredVolume                    | ui2      |
 
-== SetRelativeGroupVolume ==
+## SetRelativeGroupVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Adjustment                       | i4         |
-| output          | NewVolume                        | ui2        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Adjustment                       | i4       |
+| output        | NewVolume                        | ui2      |
 
-== SnapshotGroupVolume ==
+## SnapshotGroupVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
 
 
-= MR_ConnectionManager =
+# MR_ConnectionManager
 
 The MR_ConnectionManager service has the following actions:
 
 
-= MS_ConnectionManager =
+# MS_ConnectionManager
 
 The MS_ConnectionManager service has the following actions:
 
 
-= MusicServices =
+# MusicServices
 
 The MusicServices service has the following actions:
 
-== GetSessionId ==
+## GetSessionId
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | ServiceId                        | i2         |
-| input           | Username                         | string     |
-| output          | SessionId                        | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | ServiceId                        | i2       |
+| input         | Username                         | string   |
+| output        | SessionId                        | string   |
 
-== ListAvailableServices ==
+## ListAvailableServices
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | AvailableServiceDescriptorList   | string     |
-| output          | AvailableServiceTypeList         | string     |
-| output          | AvailableServiceListVersion      | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | AvailableServiceDescriptorList   | string   |
+| output        | AvailableServiceTypeList         | string   |
+| output        | AvailableServiceListVersion      | string   |
 
-== UpdateAvailableServices ==
+## UpdateAvailableServices
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
+| **Direction** | **Name**                         | **Type** |
 
 
-= QPlay =
+# QPlay
 
 The QPlay service has the following actions:
 
-== QPlayAuth ==
+## QPlayAuth
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | Seed                             | string     |
-| output          | Code                             | string     |
-| output          | MID                              | string     |
-| output          | DID                              | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | Seed                             | string   |
+| output        | Code                             | string   |
+| output        | MID                              | string   |
+| output        | DID                              | string   |
 
 
-= Queue =
+# Queue
 
 The Queue service has the following actions:
 
-== AddURI ==
+## AddURI
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueID                          | ui4        |
-| input           | UpdateID                         | ui4        |
-| input           | EnqueuedURI                      | string     |
-| input           | EnqueuedURIMetaData              | string     |
-| input           | DesiredFirstTrackNumberEnqueued  | ui4        |
-| input           | EnqueueAsNext                    | boolean    |
-| output          | FirstTrackNumberEnqueued         | ui4        |
-| output          | NumTracksAdded                   | ui4        |
-| output          | NewQueueLength                   | ui4        |
-| output          | NewUpdateID                      | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueID                          | ui4      |
+| input         | UpdateID                         | ui4      |
+| input         | EnqueuedURI                      | string   |
+| input         | EnqueuedURIMetaData              | string   |
+| input         | DesiredFirstTrackNumberEnqueued  | ui4      |
+| input         | EnqueueAsNext                    | boolean  |
+| output        | FirstTrackNumberEnqueued         | ui4      |
+| output        | NumTracksAdded                   | ui4      |
+| output        | NewQueueLength                   | ui4      |
+| output        | NewUpdateID                      | ui4      |
 
-== AddMultipleURIs ==
+## AddMultipleURIs
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueID                          | ui4        |
-| input           | UpdateID                         | ui4        |
-| input           | ContainerURI                     | string     |
-| input           | ContainerMetaData                | string     |
-| input           | DesiredFirstTrackNumberEnqueued  | ui4        |
-| input           | EnqueueAsNext                    | boolean    |
-| input           | NumberOfURIs                     | ui4        |
-| input           | EnqueuedURIsAndMetaData          | string     |
-| output          | FirstTrackNumberEnqueued         | ui4        |
-| output          | NumTracksAdded                   | ui4        |
-| output          | NewQueueLength                   | ui4        |
-| output          | NewUpdateID                      | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueID                          | ui4      |
+| input         | UpdateID                         | ui4      |
+| input         | ContainerURI                     | string   |
+| input         | ContainerMetaData                | string   |
+| input         | DesiredFirstTrackNumberEnqueued  | ui4      |
+| input         | EnqueueAsNext                    | boolean  |
+| input         | NumberOfURIs                     | ui4      |
+| input         | EnqueuedURIsAndMetaData          | string   |
+| output        | FirstTrackNumberEnqueued         | ui4      |
+| output        | NumTracksAdded                   | ui4      |
+| output        | NewQueueLength                   | ui4      |
+| output        | NewUpdateID                      | ui4      |
 
-== AttachQueue ==
+## AttachQueue
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueOwnerID                     | string     |
-| output          | QueueID                          | ui4        |
-| output          | QueueOwnerContext                | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueOwnerID                     | string   |
+| output        | QueueID                          | ui4      |
+| output        | QueueOwnerContext                | string   |
 
-== Backup ==
+## Backup
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
+| **Direction** | **Name**                         | **Type** |
 
-== Browse ==
+## Browse
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueID                          | ui4        |
-| input           | StartingIndex                    | ui4        |
-| input           | RequestedCount                   | ui4        |
-| output          | Result                           | string     |
-| output          | NumberReturned                   | ui4        |
-| output          | TotalMatches                     | ui4        |
-| output          | UpdateID                         | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueID                          | ui4      |
+| input         | StartingIndex                    | ui4      |
+| input         | RequestedCount                   | ui4      |
+| output        | Result                           | string   |
+| output        | NumberReturned                   | ui4      |
+| output        | TotalMatches                     | ui4      |
+| output        | UpdateID                         | ui4      |
 
-== CreateQueue ==
+## CreateQueue
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueOwnerID                     | string     |
-| input           | QueueOwnerContext                | string     |
-| output          | QueueID                          | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueOwnerID                     | string   |
+| input         | QueueOwnerContext                | string   |
+| output        | QueueID                          | ui4      |
 
-== RemoveAllTracks ==
+## RemoveAllTracks
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueID                          | ui4        |
-| input           | UpdateID                         | ui4        |
-| output          | NewUpdateID                      | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueID                          | ui4      |
+| input         | UpdateID                         | ui4      |
+| output        | NewUpdateID                      | ui4      |
 
-== RemoveTrackRange ==
+## RemoveTrackRange
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueID                          | ui4        |
-| input           | UpdateID                         | ui4        |
-| input           | StartingIndex                    | ui4        |
-| input           | NumberOfTracks                   | ui4        |
-| output          | NewUpdateID                      | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueID                          | ui4      |
+| input         | UpdateID                         | ui4      |
+| input         | StartingIndex                    | ui4      |
+| input         | NumberOfTracks                   | ui4      |
+| output        | NewUpdateID                      | ui4      |
 
-== ReorderTracks ==
+## ReorderTracks
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueID                          | ui4        |
-| input           | StartingIndex                    | ui4        |
-| input           | NumberOfTracks                   | ui4        |
-| input           | InsertBefore                     | ui4        |
-| input           | UpdateID                         | ui4        |
-| output          | NewUpdateID                      | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueID                          | ui4      |
+| input         | StartingIndex                    | ui4      |
+| input         | NumberOfTracks                   | ui4      |
+| input         | InsertBefore                     | ui4      |
+| input         | UpdateID                         | ui4      |
+| output        | NewUpdateID                      | ui4      |
 
-== ReplaceAllTracks ==
+## ReplaceAllTracks
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueID                          | ui4        |
-| input           | UpdateID                         | ui4        |
-| input           | ContainerURI                     | string     |
-| input           | ContainerMetaData                | string     |
-| input           | CurrentTrackIndex                | ui4        |
-| input           | NewCurrentTrackIndices           | string     |
-| input           | NumberOfURIs                     | ui4        |
-| input           | EnqueuedURIsAndMetaData          | string     |
-| output          | NewQueueLength                   | ui4        |
-| output          | NewUpdateID                      | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueID                          | ui4      |
+| input         | UpdateID                         | ui4      |
+| input         | ContainerURI                     | string   |
+| input         | ContainerMetaData                | string   |
+| input         | CurrentTrackIndex                | ui4      |
+| input         | NewCurrentTrackIndices           | string   |
+| input         | NumberOfURIs                     | ui4      |
+| input         | EnqueuedURIsAndMetaData          | string   |
+| output        | NewQueueLength                   | ui4      |
+| output        | NewUpdateID                      | ui4      |
 
-== SaveAsSonosPlaylist ==
+## SaveAsSonosPlaylist
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | QueueID                          | ui4        |
-| input           | Title                            | string     |
-| input           | ObjectID                         | string     |
-| output          | AssignedObjectID                 | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | QueueID                          | ui4      |
+| input         | Title                            | string   |
+| input         | ObjectID                         | string   |
+| output        | AssignedObjectID                 | string   |
 
 
-= RenderingControl =
+# RenderingControl
 
 The RenderingControl service has the following actions:
 
-== GetMute ==
+## GetMute
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| output          | CurrentMute                      | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| output        | CurrentMute                      | boolean  |
 
-== SetMute ==
+## SetMute
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| input           | DesiredMute                      | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| input         | DesiredMute                      | boolean  |
 
-== ResetBasicEQ ==
+## ResetBasicEQ
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | Bass                             | i2         |
-| output          | Treble                           | i2         |
-| output          | Loudness                         | boolean    |
-| output          | LeftVolume                       | ui2        |
-| output          | RightVolume                      | ui2        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | Bass                             | i2       |
+| output        | Treble                           | i2       |
+| output        | Loudness                         | boolean  |
+| output        | LeftVolume                       | ui2      |
+| output        | RightVolume                      | ui2      |
 
-== ResetExtEQ ==
+## ResetExtEQ
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | EQType                           | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | EQType                           | string   |
 
-== GetVolume ==
+## GetVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| output          | CurrentVolume                    | ui2        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| output        | CurrentVolume                    | ui2      |
 
-== SetVolume ==
+## SetVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| input           | DesiredVolume                    | ui2        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| input         | DesiredVolume                    | ui2      |
 
-== SetRelativeVolume ==
+## SetRelativeVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| input           | Adjustment                       | i4         |
-| output          | NewVolume                        | ui2        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| input         | Adjustment                       | i4       |
+| output        | NewVolume                        | ui2      |
 
-== GetVolumeDB ==
+## GetVolumeDB
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| output          | CurrentVolume                    | i2         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| output        | CurrentVolume                    | i2       |
 
-== SetVolumeDB ==
+## SetVolumeDB
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| input           | DesiredVolume                    | i2         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| input         | DesiredVolume                    | i2       |
 
-== GetVolumeDBRange ==
+## GetVolumeDBRange
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| output          | MinValue                         | i2         |
-| output          | MaxValue                         | i2         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| output        | MinValue                         | i2       |
+| output        | MaxValue                         | i2       |
 
-== GetBass ==
+## GetBass
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | CurrentBass                      | i2         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | CurrentBass                      | i2       |
 
-== SetBass ==
+## SetBass
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | DesiredBass                      | i2         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | DesiredBass                      | i2       |
 
-== GetTreble ==
+## GetTreble
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | CurrentTreble                    | i2         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | CurrentTreble                    | i2       |
 
-== SetTreble ==
+## SetTreble
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | DesiredTreble                    | i2         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | DesiredTreble                    | i2       |
 
-== GetEQ ==
+## GetEQ
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | EQType                           | string     |
-| output          | CurrentValue                     | i2         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | EQType                           | string   |
+| output        | CurrentValue                     | i2       |
 
-== SetEQ ==
+## SetEQ
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | EQType                           | string     |
-| input           | DesiredValue                     | i2         |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | EQType                           | string   |
+| input         | DesiredValue                     | i2       |
 
-== GetLoudness ==
+## GetLoudness
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| output          | CurrentLoudness                  | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| output        | CurrentLoudness                  | boolean  |
 
-== SetLoudness ==
+## SetLoudness
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| input           | DesiredLoudness                  | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| input         | DesiredLoudness                  | boolean  |
 
-== GetSupportsOutputFixed ==
+## GetSupportsOutputFixed
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | CurrentSupportsFixed             | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | CurrentSupportsFixed             | boolean  |
 
-== GetOutputFixed ==
+## GetOutputFixed
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | CurrentFixed                     | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | CurrentFixed                     | boolean  |
 
-== SetOutputFixed ==
+## SetOutputFixed
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | DesiredFixed                     | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | DesiredFixed                     | boolean  |
 
-== GetHeadphoneConnected ==
+## GetHeadphoneConnected
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| output          | CurrentHeadphoneConnected        | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| output        | CurrentHeadphoneConnected        | boolean  |
 
-== RampToVolume ==
+## RampToVolume
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
-| input           | RampType                         | string     |
-| input           | DesiredVolume                    | ui2        |
-| input           | ResetVolumeAfter                 | boolean    |
-| input           | ProgramURI                       | string     |
-| output          | RampTime                         | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
+| input         | RampType                         | string   |
+| input         | DesiredVolume                    | ui2      |
+| input         | ResetVolumeAfter                 | boolean  |
+| input         | ProgramURI                       | string   |
+| output        | RampTime                         | ui4      |
 
-== RestoreVolumePriorToRamp ==
+## RestoreVolumePriorToRamp
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | Channel                          | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | Channel                          | string   |
 
-== SetChannelMap ==
+## SetChannelMap
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | InstanceID                       | ui4        |
-| input           | ChannelMap                       | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | InstanceID                       | ui4      |
+| input         | ChannelMap                       | string   |
 
 
-= Service =
+# Service
 
 The Service service has the following actions:
 
 
-= SystemProperties =
+# SystemProperties
 
 The SystemProperties service has the following actions:
 
-== SetString ==
+## SetString
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | VariableName                     | string     |
-| input           | StringValue                      | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | VariableName                     | string   |
+| input         | StringValue                      | string   |
 
-== SetStringX ==
+## SetStringX
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | VariableName                     | string     |
-| input           | StringValue                      | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | VariableName                     | string   |
+| input         | StringValue                      | string   |
 
-== GetString ==
+## GetString
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | VariableName                     | string     |
-| output          | StringValue                      | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | VariableName                     | string   |
+| output        | StringValue                      | string   |
 
-== GetStringX ==
+## GetStringX
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | VariableName                     | string     |
-| output          | StringValue                      | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | VariableName                     | string   |
+| output        | StringValue                      | string   |
 
-== Remove ==
+## Remove
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | VariableName                     | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | VariableName                     | string   |
 
-== RemoveX ==
+## RemoveX
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | VariableName                     | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | VariableName                     | string   |
 
-== GetWebCode ==
+## GetWebCode
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | AccountType                      | ui4        |
-| output          | WebCode                          | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | AccountType                      | ui4      |
+| output        | WebCode                          | string   |
 
-== ProvisionTrialAccount ==
+## ProvisionTrialAccount
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | AccountType                      | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | AccountType                      | ui4      |
 
-== ProvisionCredentialedTrialAccountX ==
+## ProvisionCredentialedTrialAccountX
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | AccountType                      | ui4        |
-| input           | AccountID                        | string     |
-| input           | AccountPassword                  | string     |
-| output          | IsExpired                        | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | AccountType                      | ui4      |
+| input         | AccountID                        | string   |
+| input         | AccountPassword                  | string   |
+| output        | IsExpired                        | boolean  |
 
-== MigrateTrialAccountX ==
+## MigrateTrialAccountX
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | TargetAccountType                | ui4        |
-| input           | TargetAccountID                  | string     |
-| input           | TargetAccountPassword            | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | TargetAccountType                | ui4      |
+| input         | TargetAccountID                  | string   |
+| input         | TargetAccountPassword            | string   |
 
-== AddAccountX ==
+## AddAccountX
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | AccountType                      | ui4        |
-| input           | AccountID                        | string     |
-| input           | AccountPassword                  | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | AccountType                      | ui4      |
+| input         | AccountID                        | string   |
+| input         | AccountPassword                  | string   |
 
-== AddAccountWithCredentialsX ==
+## AddAccountWithCredentialsX
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | AccountType                      | ui4        |
-| input           | AccountToken                     | string     |
-| input           | AccountKey                       | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | AccountType                      | ui4      |
+| input         | AccountToken                     | string   |
+| input         | AccountKey                       | string   |
 
-== RemoveAccount ==
+## RemoveAccount
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | AccountType                      | ui4        |
-| input           | AccountID                        | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | AccountType                      | ui4      |
+| input         | AccountID                        | string   |
 
-== EditAccountPasswordX ==
+## EditAccountPasswordX
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | AccountType                      | ui4        |
-| input           | AccountID                        | string     |
-| input           | NewAccountPassword               | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | AccountType                      | ui4      |
+| input         | AccountID                        | string   |
+| input         | NewAccountPassword               | string   |
 
-== EditAccountMd ==
+## EditAccountMd
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | AccountType                      | ui4        |
-| input           | AccountID                        | string     |
-| input           | NewAccountMd                     | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | AccountType                      | ui4      |
+| input         | AccountID                        | string   |
+| input         | NewAccountMd                     | string   |
 
-== DoPostUpdateTasks ==
+## DoPostUpdateTasks
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
+| **Direction** | **Name**                         | **Type** |
 
-== ResetThirdPartyCredentials ==
+## ResetThirdPartyCredentials
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
+| **Direction** | **Name**                         | **Type** |
 
-== EnableRDM ==
+## EnableRDM
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | RDMValue                         | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| input         | RDMValue                         | boolean  |
 
-== GetRDM ==
+## GetRDM
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | RDMValue                         | boolean    |
+| **Direction** | **Name**                         | **Type** |
+| output        | RDMValue                         | boolean  |
 
-== ApplyRDMDefaultSettings ==
+## ApplyRDMDefaultSettings
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
+| **Direction** | **Name**                         | **Type** |
 
 
-= ZoneGroupTopology =
+# ZoneGroupTopology
 
 The ZoneGroupTopology service has the following actions:
 
-== CheckForUpdate ==
+## CheckForUpdate
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | UpdateType                       | string     |
-| input           | CachedOnly                       | boolean    |
-| input           | Version                          | string     |
-| output          | UpdateItem                       | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | UpdateType                       | string   |
+| input         | CachedOnly                       | boolean  |
+| input         | Version                          | string   |
+| output        | UpdateItem                       | string   |
 
-== BeginSoftwareUpdate ==
+## BeginSoftwareUpdate
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | UpdateURL                        | string     |
-| input           | Flags                            | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| input         | UpdateURL                        | string   |
+| input         | Flags                            | ui4      |
 
-== ReportUnresponsiveDevice ==
+## ReportUnresponsiveDevice
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | DeviceUUID                       | string     |
-| input           | DesiredAction                    | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | DeviceUUID                       | string   |
+| input         | DesiredAction                    | string   |
 
-== ReportAlarmStartedRunning ==
+## ReportAlarmStartedRunning
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
+| **Direction** | **Name**                         | **Type** |
 
-== SubmitDiagnostics ==
+## SubmitDiagnostics
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | DiagnosticID                     | ui4        |
+| **Direction** | **Name**                         | **Type** |
+| output        | DiagnosticID                     | ui4      |
 
-== RegisterMobileDevice ==
+## RegisterMobileDevice
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| input           | MobileDeviceName                 | string     |
-| input           | MobileDeviceUDN                  | string     |
-| input           | MobileIPAndPort                  | string     |
+| **Direction** | **Name**                         | **Type** |
+| input         | MobileDeviceName                 | string   |
+| input         | MobileDeviceUDN                  | string   |
+| input         | MobileIPAndPort                  | string   |
 
-== GetZoneGroupAttributes ==
+## GetZoneGroupAttributes
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | CurrentZoneGroupName             | string     |
-| output          | CurrentZoneGroupID               | string     |
-| output          | CurrentZonePlayerUUIDsInGroup    | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | CurrentZoneGroupName             | string   |
+| output        | CurrentZoneGroupID               | string   |
+| output        | CurrentZonePlayerUUIDsInGroup    | string   |
 
-== GetZoneGroupState ==
+## GetZoneGroupState
 
-| '''Direction''' | '''Name'''                       | '''Type''' |
-| output          | ZoneGroupState                   | string     |
+| **Direction** | **Name**                         | **Type** |
+| output        | ZoneGroupState                   | string   |
