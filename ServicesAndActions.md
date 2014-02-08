@@ -5,6 +5,7 @@ The AVTransport service has the following actions:
 ## SetAVTransportURI
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | CurrentURI                       | string   |
 | input         | CurrentURIMetaData               | string   |
