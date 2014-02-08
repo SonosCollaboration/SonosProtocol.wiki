@@ -13,6 +13,7 @@ The AVTransport service has the following actions:
 ## SetNextAVTransportURI
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | NextURI                          | string   |
 | input         | NextURIMetaData                  | string   |
@@ -20,6 +21,7 @@ The AVTransport service has the following actions:
 ## AddURIToQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | EnqueuedURI                      | string   |
 | input         | EnqueuedURIMetaData              | string   |
@@ -32,6 +34,7 @@ The AVTransport service has the following actions:
 ## AddMultipleURIsToQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | UpdateID                         | ui4      |
 | input         | NumberOfURIs                     | ui4      |
@@ -49,6 +52,7 @@ The AVTransport service has the following actions:
 ## ReorderTracksInQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | StartingIndex                    | ui4      |
 | input         | NumberOfTracks                   | ui4      |
@@ -58,6 +62,7 @@ The AVTransport service has the following actions:
 ## RemoveTrackFromQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | ObjectID                         | string   |
 | input         | UpdateID                         | ui4      |
@@ -65,6 +70,7 @@ The AVTransport service has the following actions:
 ## RemoveTrackRangeFromQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | UpdateID                         | ui4      |
 | input         | StartingIndex                    | ui4      |
@@ -74,11 +80,13 @@ The AVTransport service has the following actions:
 ## RemoveAllTracksFromQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## SaveQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Title                            | string   |
 | input         | ObjectID                         | string   |
@@ -87,11 +95,13 @@ The AVTransport service has the following actions:
 ## BackupQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## CreateSavedQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Title                            | string   |
 | input         | EnqueuedURI                      | string   |
@@ -104,6 +114,7 @@ The AVTransport service has the following actions:
 ## AddURIToSavedQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | ObjectID                         | string   |
 | input         | UpdateID                         | ui4      |
@@ -117,6 +128,7 @@ The AVTransport service has the following actions:
 ## ReorderTracksInSavedQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | ObjectID                         | string   |
 | input         | UpdateID                         | ui4      |
@@ -129,6 +141,7 @@ The AVTransport service has the following actions:
 ## GetMediaInfo
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | NrTracks                         | ui4      |
 | output        | MediaDuration                    | string   |
@@ -143,6 +156,7 @@ The AVTransport service has the following actions:
 ## GetTransportInfo
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | CurrentTransportState            | string   |
 | output        | CurrentTransportStatus           | string   |
@@ -151,6 +165,7 @@ The AVTransport service has the following actions:
 ## GetPositionInfo
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | Track                            | ui4      |
 | output        | TrackDuration                    | string   |
@@ -164,6 +179,7 @@ The AVTransport service has the following actions:
 ## GetDeviceCapabilities
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | PlayMedia                        | string   |
 | output        | RecMedia                         | string   |
@@ -172,6 +188,7 @@ The AVTransport service has the following actions:
 ## GetTransportSettings
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | PlayMode                         | string   |
 | output        | RecQualityMode                   | string   |
@@ -179,28 +196,33 @@ The AVTransport service has the following actions:
 ## GetCrossfadeMode
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | CrossfadeMode                    | boolean  |
 
 ## Stop
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## Play
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Speed                            | string   |
 
 ## Pause
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## Seek
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Unit                             | string   |
 | input         | Target                           | string   |
@@ -208,60 +230,71 @@ The AVTransport service has the following actions:
 ## Next
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## NextProgrammedRadioTracks
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## Previous
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## NextSection
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## PreviousSection
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## SetPlayMode
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | NewPlayMode                      | string   |
 
 ## SetCrossfadeMode
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | CrossfadeMode                    | boolean  |
 
 ## NotifyDeletedURI
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | DeletedURI                       | string   |
 
 ## GetCurrentTransportActions
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | Actions                          | string   |
 
 ## BecomeCoordinatorOfStandaloneGroup
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 ## DelegateGroupCoordinationTo
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | NewCoordinator                   | string   |
 | input         | RejoinGroup                      | boolean  |
@@ -269,6 +302,7 @@ The AVTransport service has the following actions:
 ## BecomeGroupCoordinator
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | CurrentCoordinator               | string   |
 | input         | CurrentGroupID                   | string   |
@@ -284,6 +318,7 @@ The AVTransport service has the following actions:
 ## BecomeGroupCoordinatorAndSource
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | CurrentCoordinator               | string   |
 | input         | CurrentGroupID                   | string   |
@@ -301,6 +336,7 @@ The AVTransport service has the following actions:
 ## ChangeCoordinator
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | CurrentCoordinator               | string   |
 | input         | NewCoordinator                   | string   |
@@ -309,6 +345,7 @@ The AVTransport service has the following actions:
 ## ChangeTransportSettings
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | NewTransportSettings             | string   |
 | input         | CurrentAVTransportURI            | string   |
@@ -316,12 +353,14 @@ The AVTransport service has the following actions:
 ## ConfigureSleepTimer
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | NewSleepTimerDuration            | string   |
 
 ## GetRemainingSleepTimerDuration
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | RemainingSleepTimerDuration      | string   |
 | output        | CurrentSleepTimerGeneration      | ui4      |
@@ -329,6 +368,7 @@ The AVTransport service has the following actions:
 ## RunAlarm
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | AlarmID                          | ui4      |
 | input         | LoggedStartTime                  | string   |
@@ -342,6 +382,7 @@ The AVTransport service has the following actions:
 ## StartAutoplay
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | ProgramURI                       | string   |
 | input         | ProgramMetaData                  | string   |
@@ -352,6 +393,7 @@ The AVTransport service has the following actions:
 ## GetRunningAlarmProperties
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | AlarmID                          | ui4      |
 | output        | GroupID                          | string   |
@@ -360,6 +402,7 @@ The AVTransport service has the following actions:
 ## SnoozeAlarm
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Duration                         | string   |
 
@@ -371,30 +414,35 @@ The AlarmClock service has the following actions:
 ## SetFormat
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | DesiredTimeFormat                | string   |
 | input         | DesiredDateFormat                | string   |
 
 ## GetFormat
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentTimeFormat                | string   |
 | output        | CurrentDateFormat                | string   |
 
 ## SetTimeZone
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | Index                            | i4       |
 | input         | AutoAdjustDst                    | boolean  |
 
 ## GetTimeZone
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | Index                            | i4       |
 | output        | AutoAdjustDst                    | boolean  |
 
 ## GetTimeZoneAndRule
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | Index                            | i4       |
 | output        | AutoAdjustDst                    | boolean  |
 | output        | CurrentTimeZone                  | string   |
@@ -402,34 +450,40 @@ The AlarmClock service has the following actions:
 ## GetTimeZoneRule
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | Index                            | i4       |
 | output        | TimeZone                         | string   |
 
 ## SetTimeServer
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | DesiredTimeServer                | string   |
 
 ## GetTimeServer
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentTimeServer                | string   |
 
 ## SetTimeNow
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | DesiredTime                      | string   |
 | input         | TimeZoneForDesiredTime           | string   |
 
 ## GetHouseholdTimeAtStamp
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | TimeStamp                        | string   |
 | output        | HouseholdUTCTime                 | string   |
 
 ## GetTimeNow
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentUTCTime                   | string   |
 | output        | CurrentLocalTime                 | string   |
 | output        | CurrentTimeZone                  | string   |
@@ -438,6 +492,7 @@ The AlarmClock service has the following actions:
 ## CreateAlarm
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | StartLocalTime                   | string   |
 | input         | Duration                         | string   |
 | input         | Recurrence                       | string   |
@@ -453,6 +508,7 @@ The AlarmClock service has the following actions:
 ## UpdateAlarm
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ID                               | ui4      |
 | input         | StartLocalTime                   | string   |
 | input         | Duration                         | string   |
@@ -468,22 +524,26 @@ The AlarmClock service has the following actions:
 ## DestroyAlarm
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ID                               | ui4      |
 
 ## ListAlarms
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentAlarmList                 | string   |
 | output        | CurrentAlarmListVersion          | string   |
 
 ## SetDailyIndexRefreshTime
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | DesiredDailyIndexRefreshTime     | string   |
 
 ## GetDailyIndexRefreshTime
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentDailyIndexRefreshTime     | string   |
 
 
@@ -494,31 +554,37 @@ The ContentDirectory service has the following actions:
 ## GetSearchCapabilities
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | SearchCaps                       | string   |
 
 ## GetSortCapabilities
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | SortCaps                         | string   |
 
 ## GetSystemUpdateID
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | Id                               | ui4      |
 
 ## GetAlbumArtistDisplayOption
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | AlbumArtistDisplayOption         | string   |
 
 ## GetLastIndexChange
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | LastIndexChange                  | string   |
 
 ## Browse
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ObjectID                         | string   |
 | input         | BrowseFlag                       | string   |
 | input         | Filter                           | string   |
@@ -533,6 +599,7 @@ The ContentDirectory service has the following actions:
 ## FindPrefix
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ObjectID                         | string   |
 | input         | Prefix                           | string   |
 | output        | StartingIndex                    | ui4      |
@@ -541,6 +608,7 @@ The ContentDirectory service has the following actions:
 ## GetAllPrefixLocations
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ObjectID                         | string   |
 | output        | TotalPrefixes                    | ui4      |
 | output        | PrefixAndIndexCSV                | string   |
@@ -549,6 +617,7 @@ The ContentDirectory service has the following actions:
 ## CreateObject
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ContainerID                      | string   |
 | input         | Elements                         | string   |
 | output        | ObjectID                         | string   |
@@ -557,6 +626,7 @@ The ContentDirectory service has the following actions:
 ## UpdateObject
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ObjectID                         | string   |
 | input         | CurrentTagValue                  | string   |
 | input         | NewTagValue                      | string   |
@@ -564,35 +634,42 @@ The ContentDirectory service has the following actions:
 ## DestroyObject
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ObjectID                         | string   |
 
 ## RefreshShareList
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 
 ## RefreshShareIndex
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | AlbumArtistDisplayOption         | string   |
 
 ## RequestResort
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | SortOrder                        | string   |
 
 ## GetShareIndexInProgress
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | IsIndexing                       | boolean  |
 
 ## GetBrowseable
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | IsBrowseable                     | boolean  |
 
 ## SetBrowseable
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | Browseable                       | boolean  |
 
 
@@ -603,46 +680,55 @@ The DeviceProperties service has the following actions:
 ## SetLEDState
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | DesiredLEDState                  | string   |
 
 ## GetLEDState
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentLEDState                  | string   |
 
 ## SetInvisible
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | DesiredInvisible                 | boolean  |
 
 ## GetInvisible
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentInvisible                 | boolean  |
 
 ## AddBondedZones
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ChannelMapSet                    | string   |
 
 ## RemoveBondedZones
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ChannelMapSet                    | string   |
 
 ## CreateStereoPair
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ChannelMapSet                    | string   |
 
 ## SeparateStereoPair
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ChannelMapSet                    | string   |
 
 ## SetZoneAttributes
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | DesiredZoneName                  | string   |
 | input         | DesiredIcon                      | string   |
 | input         | DesiredConfiguration             | string   |
@@ -650,6 +736,7 @@ The DeviceProperties service has the following actions:
 ## GetZoneAttributes
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentZoneName                  | string   |
 | output        | CurrentIcon                      | string   |
 | output        | CurrentConfiguration             | string   |
@@ -657,11 +744,13 @@ The DeviceProperties service has the following actions:
 ## GetHouseholdID
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentHouseholdID               | string   |
 
 ## GetZoneInfo
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | SerialNumber                     | string   |
 | output        | SoftwareVersion                  | string   |
 | output        | DisplaySoftwareVersion           | string   |
@@ -675,57 +764,68 @@ The DeviceProperties service has the following actions:
 ## SetAutoplayLinkedZones
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | IncludeLinkedZones               | boolean  |
 
 ## GetAutoplayLinkedZones
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | IncludeLinkedZones               | boolean  |
 
 ## SetAutoplayRoomUUID
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | RoomUUID                         | string   |
 
 ## GetAutoplayRoomUUID
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | RoomUUID                         | string   |
 
 ## SetAutoplayVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | Volume                           | ui2      |
 
 ## GetAutoplayVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentVolume                    | ui2      |
 
 ## ImportSetting
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | SettingID                        | ui4      |
 | input         | SettingURI                       | string   |
 
 ## SetUseAutoplayVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | UseVolume                        | boolean  |
 
 ## GetUseAutoplayVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | UseVolume                        | boolean  |
 
 ## AddHTSatellite
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | HTSatChanMapSet                  | string   |
 
 ## RemoveHTSatellite
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | SatRoomUUID                      | string   |
 
 
@@ -736,6 +836,7 @@ The GroupManagement service has the following actions:
 ## AddMember
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | MemberID                         | string   |
 | output        | CurrentTransportSettings         | string   |
 | output        | GroupUUIDJoined                  | string   |
@@ -745,11 +846,13 @@ The GroupManagement service has the following actions:
 ## RemoveMember
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | MemberID                         | string   |
 
 ## ReportTrackBufferingResult
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | MemberID                         | string   |
 | input         | ResultCode                       | i4       |
 
@@ -761,30 +864,35 @@ The GroupRenderingControl service has the following actions:
 ## GetGroupMute
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | CurrentMute                      | boolean  |
 
 ## SetGroupMute
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | DesiredMute                      | boolean  |
 
 ## GetGroupVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | CurrentVolume                    | ui2      |
 
 ## SetGroupVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | DesiredVolume                    | ui2      |
 
 ## SetRelativeGroupVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Adjustment                       | i4       |
 | output        | NewVolume                        | ui2      |
@@ -792,6 +900,7 @@ The GroupRenderingControl service has the following actions:
 ## SnapshotGroupVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 
 
@@ -812,6 +921,7 @@ The MusicServices service has the following actions:
 ## GetSessionId
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | ServiceId                        | i2       |
 | input         | Username                         | string   |
 | output        | SessionId                        | string   |
@@ -819,6 +929,7 @@ The MusicServices service has the following actions:
 ## ListAvailableServices
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | AvailableServiceDescriptorList   | string   |
 | output        | AvailableServiceTypeList         | string   |
 | output        | AvailableServiceListVersion      | string   |
@@ -826,6 +937,7 @@ The MusicServices service has the following actions:
 ## UpdateAvailableServices
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 
 
 # QPlay
@@ -835,6 +947,7 @@ The QPlay service has the following actions:
 ## QPlayAuth
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | Seed                             | string   |
 | output        | Code                             | string   |
 | output        | MID                              | string   |
@@ -848,6 +961,7 @@ The Queue service has the following actions:
 ## AddURI
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueID                          | ui4      |
 | input         | UpdateID                         | ui4      |
 | input         | EnqueuedURI                      | string   |
@@ -862,6 +976,7 @@ The Queue service has the following actions:
 ## AddMultipleURIs
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueID                          | ui4      |
 | input         | UpdateID                         | ui4      |
 | input         | ContainerURI                     | string   |
@@ -878,6 +993,7 @@ The Queue service has the following actions:
 ## AttachQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueOwnerID                     | string   |
 | output        | QueueID                          | ui4      |
 | output        | QueueOwnerContext                | string   |
@@ -885,10 +1001,12 @@ The Queue service has the following actions:
 ## Backup
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 
 ## Browse
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueID                          | ui4      |
 | input         | StartingIndex                    | ui4      |
 | input         | RequestedCount                   | ui4      |
@@ -900,6 +1018,7 @@ The Queue service has the following actions:
 ## CreateQueue
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueOwnerID                     | string   |
 | input         | QueueOwnerContext                | string   |
 | output        | QueueID                          | ui4      |
@@ -907,6 +1026,7 @@ The Queue service has the following actions:
 ## RemoveAllTracks
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueID                          | ui4      |
 | input         | UpdateID                         | ui4      |
 | output        | NewUpdateID                      | ui4      |
@@ -914,6 +1034,7 @@ The Queue service has the following actions:
 ## RemoveTrackRange
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueID                          | ui4      |
 | input         | UpdateID                         | ui4      |
 | input         | StartingIndex                    | ui4      |
@@ -923,6 +1044,7 @@ The Queue service has the following actions:
 ## ReorderTracks
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueID                          | ui4      |
 | input         | StartingIndex                    | ui4      |
 | input         | NumberOfTracks                   | ui4      |
@@ -933,6 +1055,7 @@ The Queue service has the following actions:
 ## ReplaceAllTracks
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueID                          | ui4      |
 | input         | UpdateID                         | ui4      |
 | input         | ContainerURI                     | string   |
@@ -947,6 +1070,7 @@ The Queue service has the following actions:
 ## SaveAsSonosPlaylist
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | QueueID                          | ui4      |
 | input         | Title                            | string   |
 | input         | ObjectID                         | string   |
@@ -960,6 +1084,7 @@ The RenderingControl service has the following actions:
 ## GetMute
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | output        | CurrentMute                      | boolean  |
@@ -967,6 +1092,7 @@ The RenderingControl service has the following actions:
 ## SetMute
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | input         | DesiredMute                      | boolean  |
@@ -974,6 +1100,7 @@ The RenderingControl service has the following actions:
 ## ResetBasicEQ
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | Bass                             | i2       |
 | output        | Treble                           | i2       |
@@ -984,12 +1111,14 @@ The RenderingControl service has the following actions:
 ## ResetExtEQ
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | EQType                           | string   |
 
 ## GetVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | output        | CurrentVolume                    | ui2      |
@@ -997,6 +1126,7 @@ The RenderingControl service has the following actions:
 ## SetVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | input         | DesiredVolume                    | ui2      |
@@ -1004,6 +1134,7 @@ The RenderingControl service has the following actions:
 ## SetRelativeVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | input         | Adjustment                       | i4       |
@@ -1012,6 +1143,7 @@ The RenderingControl service has the following actions:
 ## GetVolumeDB
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | output        | CurrentVolume                    | i2       |
@@ -1019,6 +1151,7 @@ The RenderingControl service has the following actions:
 ## SetVolumeDB
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | input         | DesiredVolume                    | i2       |
@@ -1026,6 +1159,7 @@ The RenderingControl service has the following actions:
 ## GetVolumeDBRange
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | output        | MinValue                         | i2       |
@@ -1034,30 +1168,35 @@ The RenderingControl service has the following actions:
 ## GetBass
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | CurrentBass                      | i2       |
 
 ## SetBass
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | DesiredBass                      | i2       |
 
 ## GetTreble
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | CurrentTreble                    | i2       |
 
 ## SetTreble
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | DesiredTreble                    | i2       |
 
 ## GetEQ
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | EQType                           | string   |
 | output        | CurrentValue                     | i2       |
@@ -1065,6 +1204,7 @@ The RenderingControl service has the following actions:
 ## SetEQ
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | EQType                           | string   |
 | input         | DesiredValue                     | i2       |
@@ -1072,6 +1212,7 @@ The RenderingControl service has the following actions:
 ## GetLoudness
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | output        | CurrentLoudness                  | boolean  |
@@ -1079,6 +1220,7 @@ The RenderingControl service has the following actions:
 ## SetLoudness
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | input         | DesiredLoudness                  | boolean  |
@@ -1086,30 +1228,35 @@ The RenderingControl service has the following actions:
 ## GetSupportsOutputFixed
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | CurrentSupportsFixed             | boolean  |
 
 ## GetOutputFixed
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | CurrentFixed                     | boolean  |
 
 ## SetOutputFixed
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | DesiredFixed                     | boolean  |
 
 ## GetHeadphoneConnected
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | output        | CurrentHeadphoneConnected        | boolean  |
 
 ## RampToVolume
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 | input         | RampType                         | string   |
@@ -1121,12 +1268,14 @@ The RenderingControl service has the following actions:
 ## RestoreVolumePriorToRamp
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | Channel                          | string   |
 
 ## SetChannelMap
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | InstanceID                       | ui4      |
 | input         | ChannelMap                       | string   |
 
@@ -1143,51 +1292,60 @@ The SystemProperties service has the following actions:
 ## SetString
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | VariableName                     | string   |
 | input         | StringValue                      | string   |
 
 ## SetStringX
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | VariableName                     | string   |
 | input         | StringValue                      | string   |
 
 ## GetString
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | VariableName                     | string   |
 | output        | StringValue                      | string   |
 
 ## GetStringX
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | VariableName                     | string   |
 | output        | StringValue                      | string   |
 
 ## Remove
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | VariableName                     | string   |
 
 ## RemoveX
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | VariableName                     | string   |
 
 ## GetWebCode
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | AccountType                      | ui4      |
 | output        | WebCode                          | string   |
 
 ## ProvisionTrialAccount
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | AccountType                      | ui4      |
 
 ## ProvisionCredentialedTrialAccountX
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | AccountType                      | ui4      |
 | input         | AccountID                        | string   |
 | input         | AccountPassword                  | string   |
@@ -1196,6 +1354,7 @@ The SystemProperties service has the following actions:
 ## MigrateTrialAccountX
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | TargetAccountType                | ui4      |
 | input         | TargetAccountID                  | string   |
 | input         | TargetAccountPassword            | string   |
@@ -1203,6 +1362,7 @@ The SystemProperties service has the following actions:
 ## AddAccountX
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | AccountType                      | ui4      |
 | input         | AccountID                        | string   |
 | input         | AccountPassword                  | string   |
@@ -1210,6 +1370,7 @@ The SystemProperties service has the following actions:
 ## AddAccountWithCredentialsX
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | AccountType                      | ui4      |
 | input         | AccountToken                     | string   |
 | input         | AccountKey                       | string   |
@@ -1217,12 +1378,14 @@ The SystemProperties service has the following actions:
 ## RemoveAccount
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | AccountType                      | ui4      |
 | input         | AccountID                        | string   |
 
 ## EditAccountPasswordX
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | AccountType                      | ui4      |
 | input         | AccountID                        | string   |
 | input         | NewAccountPassword               | string   |
@@ -1230,6 +1393,7 @@ The SystemProperties service has the following actions:
 ## EditAccountMd
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | AccountType                      | ui4      |
 | input         | AccountID                        | string   |
 | input         | NewAccountMd                     | string   |
@@ -1237,24 +1401,29 @@ The SystemProperties service has the following actions:
 ## DoPostUpdateTasks
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 
 ## ResetThirdPartyCredentials
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 
 ## EnableRDM
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | RDMValue                         | boolean  |
 
 ## GetRDM
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | RDMValue                         | boolean  |
 
 ## ApplyRDMDefaultSettings
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 
 
 # ZoneGroupTopology
@@ -1264,6 +1433,7 @@ The ZoneGroupTopology service has the following actions:
 ## CheckForUpdate
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | UpdateType                       | string   |
 | input         | CachedOnly                       | boolean  |
 | input         | Version                          | string   |
@@ -1272,27 +1442,32 @@ The ZoneGroupTopology service has the following actions:
 ## BeginSoftwareUpdate
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | UpdateURL                        | string   |
 | input         | Flags                            | ui4      |
 
 ## ReportUnresponsiveDevice
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | DeviceUUID                       | string   |
 | input         | DesiredAction                    | string   |
 
 ## ReportAlarmStartedRunning
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 
 ## SubmitDiagnostics
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | DiagnosticID                     | ui4      |
 
 ## RegisterMobileDevice
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | input         | MobileDeviceName                 | string   |
 | input         | MobileDeviceUDN                  | string   |
 | input         | MobileIPAndPort                  | string   |
@@ -1300,6 +1475,7 @@ The ZoneGroupTopology service has the following actions:
 ## GetZoneGroupAttributes
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | CurrentZoneGroupName             | string   |
 | output        | CurrentZoneGroupID               | string   |
 | output        | CurrentZonePlayerUUIDsInGroup    | string   |
@@ -1307,4 +1483,5 @@ The ZoneGroupTopology service has the following actions:
 ## GetZoneGroupState
 
 | **Direction** | **Name**                         | **Type** |
+| ------------- | -------------------------------- | -------- |
 | output        | ZoneGroupState                   | string   |
